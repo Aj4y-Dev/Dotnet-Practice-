@@ -1,0 +1,44 @@
+
+@{
+    ViewData["Title"] = "Server State Management";
+}
+
+<h2>Server-Side State Management</h2>
+
+<hr />
+
+<h3>1. Session State</h3>
+
+<form asp-action="SaveSession" method="post">
+    <input type="text" name="username"
+           placeholder="Enter username" required />
+    <button type="submit">Save Session</button>
+</form>
+
+<p>Stored Username: @ViewBag.Username</p>
+
+<a asp-action="RemoveSession">Remove Session</a>
+
+<hr />
+
+<h3>2. TempData</h3>
+
+<a asp-action="SaveTempData">Send TempData Message</a>
+
+<hr />
+
+<h3>3. HttpContext</h3>
+
+<a asp-action="HttpInfo">View HTTP Information</a>
+
+<hr />
+
+<h3>4. Cache</h3>
+
+<a asp-action="CacheData">Retrieve Cached Data</a>
+
+<br />
+
+<a asp-action="RemoveCache">Remove Cached Data</a>
+
+<hr />
