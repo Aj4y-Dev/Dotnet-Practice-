@@ -1,0 +1,6 @@
+@JQueryApiDemo_HostAddress = http://localhost:5034
+
+GET {{JQueryApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

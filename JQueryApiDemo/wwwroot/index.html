@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>jQuery API Demo</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>jQuery + ASP.NET Core Web API</h1>
+
+      <h2>Add New User</h2>
+
+      <form id="userForm">
+        <input type="text" id="name" placeholder="Enter your name" />
+
+        <input type="email" id="email" placeholder="Enter your email" />
+
+        <input type="password" id="password" placeholder="Enter password" />
+
+        <input
+          type="text"
+          id="phone"
+          placeholder="Enter 10-digit phone number"
+        />
+
+        <button type="submit">Add User</button>
+      </form>
+
+      <p id="message"></p>
+
+      <hr />
+
+      <h2>Registered Users</h2>
+
+      <button id="loadUsers">Load Users</button>
+
+      <div id="userList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
