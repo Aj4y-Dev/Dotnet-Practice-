@@ -1,0 +1,43 @@
+
+@{
+    ViewData["Title"] = "Client State Management";
+}
+
+<h2>Client-Side State Management</h2>
+
+<hr />
+
+<h3>1. Cookies</h3>
+
+<form asp-action="SaveCookie" method="post">
+    <input type="text" name="username"
+           placeholder="Enter username" required />
+
+    <button type="submit">Save Cookie</button>
+</form>
+
+<p>Stored Cookie: @ViewBag.CookieValue</p>
+
+<a asp-action="RemoveCookie">Delete Cookie</a>
+
+<hr />
+
+<h3>2. Query Strings</h3>
+
+<form asp-action="Query" method="get">
+    <input type="text" name="username"
+           placeholder="Enter username" required />
+
+    <button type="submit">Send Query String</button>
+</form>
+
+<hr />
+
+<h3>3. Hidden Fields</h3>
+
+<a asp-action="Hidden">Open Hidden Field Example</a>
+
+<hr />
+
+<a asp-controller="State"
+   asp-action="Index">Back to Server State Management</a>
