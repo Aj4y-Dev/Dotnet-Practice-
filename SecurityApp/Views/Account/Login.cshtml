@@ -1,0 +1,16 @@
+@model SecurityApp.Models.RegisterViewModel
+
+<h2>User Login</h2>
+
+<form asp-action="Login" method="post">
+    <input asp-for="Email" placeholder="Email" />
+
+    <input asp-for="Password" type="password"
+           placeholder="Password" />
+
+    <button type="submit">Login</button>
+</form>
+
+<div asp-validation-summary="All"></div>
+
+<a asp-action="Register">Register</a>

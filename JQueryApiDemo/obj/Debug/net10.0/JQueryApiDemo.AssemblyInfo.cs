@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JQueryApiDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47bf05d7dbfc54073475244019dc61f39cf79710")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26e5f64a27374a019b21addf12b545142a2d5762")]
 [assembly: System.Reflection.AssemblyProductAttribute("JQueryApiDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JQueryApiDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
